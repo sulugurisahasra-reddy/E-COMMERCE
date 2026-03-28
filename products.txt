@@ -1,0 +1,20 @@
+1,Laptop,50000
+2,Phone,20000
+3,Headphones,2000
+4,Mouse,500
+5,Smart Watch,3000
+6,Bluetooth Speaker,1200
+7,T-Shirt,500
+8,Jeans,1200
+9,Shoes,2000
+10,Backpack,900
+11,Sunglasses,700
+12,Coffee Maker,2500
+13,Mixer Grinder,3500
+14,Electric Kettle,1000
+15,Table Lamp,600
+16,Water Bottle,300
+17,Notebook,100
+18,Calculator,800
+19,Face Wash,250
+20,Shampoo,400
